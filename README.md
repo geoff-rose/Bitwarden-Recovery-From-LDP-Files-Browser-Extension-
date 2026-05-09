@@ -54,13 +54,11 @@ Other common profile folders include `Default`, `Profile 1`, `Profile 2`, etc.
 
 ### macOS Chrome
 
-Replace `<user>` and the profile name/number with your own values:
+I had to use Cmd + Shift + G because the folder with the LDB files is hidden
 
 ```text
-/Users/<user>/Library/Application Support/Google/Chrome/Profile 5/Local Extension Settings/nngceckbapebfimnlniiiahkandclblb
+~/Library/Application Support/Google/Chrome/Default/Local Extension Settings/nngceckbapebfimnlniiiahkandclblb
 ```
-
-Other common profile folders include `Default`, `Profile 1`, `Profile 2`, etc.
 
 ### Chromium-Based Browsers
 
